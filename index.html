@@ -561,11 +561,6 @@ const MEMBERS = [
     { accountName: "みやむら☆真面目です", rank: "970", gameId: "788461597168", rankStatus: "updated" },
     { accountName: "おとさか", rank: "593", gameId: "118748871282", rankStatus: "updated" },
   ]},
-  { lineName: "のえる", note: "神殿:なんでもOK\nランク差:325以上\n垢:1垢でもOK\n番号:777のみ\n厳選キャラ:OK\nワンパンキャラのみ", accounts: [
-    { accountName: "でっぷさん➌", rank: "2240", gameId: "486755007379", rankStatus: "updated" },
-    { accountName: "でっぷさん2nd➌", rank: "683", gameId: "698461944617", rankStatus: "updated" },
-    { accountName: "でっぷさん3rd➌", rank: "495", gameId: "264403645106", rankStatus: "updated" },
-  ]},
   { lineName: "なるせ", note: "神殿:なんでもOK\nランク差:気にしない\n垢:複数垢のみ\n番号:番号無しでもOK\n厳選キャラ:NG\nワンパンキャラのみ", accounts: [
     { accountName: "1", rank: "2000", gameId: "089726810", rankStatus: "updated" },
     { accountName: "2", rank: "823", gameId: "556758655404", rankStatus: "updated" },
@@ -912,6 +907,11 @@ if (!updateMessage) {
 
 // ==== 退会者情報 ====
 const WITHDRAWN = [
+  { lineName: "のえる", accounts: [
+    { accountName: "でっぷさん➌", rank: "2240", gameId: "486755007379" },
+    { accountName: "でっぷさん2nd➌", rank: "683", gameId: "698461944617" },
+    { accountName: "でっぷさん3rd➌", rank: "495", gameId: "264403645106" },
+  ]},
 ];
 (function renderWithdrawn(){
   const wrap = document.getElementById('withdrawnWrap');
